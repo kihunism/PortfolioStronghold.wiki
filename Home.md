@@ -1,1 +1,1 @@
-Welcome to the PortfolioStronghold wiki!
+포트폴리오를 보관하고 발전시키고 자랑하세요!
